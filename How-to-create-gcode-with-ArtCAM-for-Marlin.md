@@ -1,4 +1,4 @@
-There is a good video showing passes of creating the gcode with ArtCAM:
+There is a good video showing passes of creating the gcode with ArtCAM (better the 2018 version):
 https://youtu.be/R3WOpUCNXA4?feature=shared
 
 The problem is - ...it is in Spanish, and there is a lot of video to translate, but if you have difficulties with the language - you can just repeat what he does in the video
